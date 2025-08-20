@@ -1,0 +1,90 @@
+/* ======= Estilos Globales ======= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f8cdda, #1d2b64);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ======= Contenedor principal ======= */
+.App {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  max-width: 600px;
+  width: 90%;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* ======= Títulos ======= */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #ffdde1;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #ffe9ec;
+}
+
+h3 {
+  margin-top: 1.5rem;
+  font-size: 1.4rem;
+  color: #ffd6f6;
+}
+
+/* ======= Lista ======= */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(0, 0, 0, 0.2);
+  margin: 0.5rem auto;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  width: fit-content;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+li:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* ======= Imagen ======= */
+img {
+  margin-top: 1rem;
+  border-radius: 15px;
+  max-width: 200px;
+  border: 3px solid #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* ======= Enlace ======= */
+a {
+  color: #dee20bd8;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0bbaffb7;
+  text-shadow: 0 0 10px #fff;
+}
+
+/* ======= Animación ======= */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
